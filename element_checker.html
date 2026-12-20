@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Element Checker | ICT 10</title>
+
+    <!-- PyScript -->
+    <link rel="stylesheet"
+          href="https://pyscript.net/releases/2025.3.1/core.css">
+    <script type="module"
+            src="https://pyscript.net/releases/2025.3.1/core.js"></script>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background-color: #212028;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 30px 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            background-color: #ede9e6;
+            color: #161616;
+            width: 100%;
+            max-width: 600px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: #45453F;
+            text-align: center;
+        }
+
+        h2 {
+            color: #59594F;
+            font-size: 19px;
+        }
+
+        .subtitle {
+            color: #66665e;
+            text-align: center;
+            line-height: 1.5;
+        }
+
+        .divider {
+            border: 1px solid #B8B8A7;
+            margin: 22px 0;
+        }
+
+        .section-title {
+            color: #59594F;
+            text-align: center;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        label {
+            color: #45453F;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border: 1px solid #99998F;
+            border-radius: 4px;
+            background-color: white;
+        }
+
+        input:focus {
+            outline: 2px solid #99998F;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px 15px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 4px;
+            background-color: #6b2f2c;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #85413b;
+        }
+
+        #result {
+            background-color: #e2ded9;
+            color: #161616;
+            border: 1px solid #B8B8A7;
+            border-radius: 5px;
+            padding: 20px;
+            margin-top: 25px;
+            line-height: 1.8;
+            overflow-wrap: anywhere;
+        }
+
+        .result-heading {
+            color: #6b2f2c;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 12px;
+        }
+
+        .element-symbol {
+            color: #6b2f2c;
+            font-size: 38px;
+            font-weight: bold;
+            text-align: center;
+            margin: 10px;
+        }
+
+        .footer {
+            color: #ede9e6;
+            text-align: center;
+            font-size: 12px;
+            margin-top: 20px;
+        }
+        /* NAVIGATION BAR BTW */
+.navbar-custom {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 25px 0 30px;
+}
+
+.navbar-custom a {
+    text-decoration: none;
+    color: #ede9e6;
+    background-color: #6b2f2c;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar-custom a:hover {
+    background-color: #4d211f;
+    color: white;
+    transform: translateY(-2px);
+}
+    </style>
+</head>
+
+<body>
+
+    <div>
+        <div class="container">
+
+            <h1>Periodic Table Element Checker ⚗</h1>
+
+            <p class="subtitle">
+                Discover the basic information of chemical elements.
+            </p>
+
+            <hr class="divider">
+
+            <p class="section-title">
+                CHEMICAL ELEMENT DATABASE
+            </p>
+
+            <h2>Search for an Element</h2>
+
+            <label for="element_input">
+                Element Name, Symbol, or Atomic Number:
+            </label>
+
+            <input type="text"
+                   id="element_input"
+                   placeholder="Example: Oxygen, O, or 8">
+
+            <button type="button"
+                    py-click="check_element">
+                CHECK ELEMENT
+            </button>
+
+            <div id="result" aria-live="polite">
+                <div class="result-heading">
+                    ELEMENT INFORMATION
+                </div>
+
+                Your element information will appear here.
+            </div>
+
+        </div>
+
+        <p class="footer">
+            ICT 10 • Periodic Table Element Checker
+        </p>
+
+        <nav class="navbar-custom">
+    <a href="index.html">Home</a>
+    <a href="element_checker.html">Element Checker</a>
+    <a href="club_members.html">Club Members</a>
+    <a href="creator.html">Meet the Creator</a>
+</nav>
+
+    </div>
+
+    <!-- Connect Python file -->
+    <script type="py" src="./element_checker.py"></script>
+
+</body>
+</html>

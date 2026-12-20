@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hogwarts | Enrollment Registry</title>
+
+    <!-- PyScript -->
+    <link rel="stylesheet"
+          href="https://pyscript.net/releases/2025.3.1/core.css">
+    <script type="module"
+            src="https://pyscript.net/releases/2025.3.1/core.js"></script>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background-color: #212028;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 30px 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            background-color: #ede9e6;
+            color: #161616;
+            width: 100%;
+            max-width: 600px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: #45453F;
+            text-align: center;
+        }
+
+        h2 {
+            color: #59594F;
+            font-size: 19px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #66665e;
+        }
+
+        .divider {
+            border: 1px solid #B8B8A7;
+            margin: 22px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #59594F;
+            font-weight: bold;
+            font-size: 13px;
+            letter-spacing: 1px;
+        }
+
+        label {
+            color: #45453F;
+            font-weight: bold;
+        }
+
+        input {
+            padding: 10px;
+            width: 100%;
+            border: 1px solid #99998F;
+            border-radius: 4px;
+            background-color: white;
+            margin-top: 7px;
+        }
+
+        input:focus {
+            outline: 2px solid #99998F;
+        }
+
+        .verify-btn {
+            background-color: #6b2f2c;
+            color: white;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 4px;
+            width: 100%;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .verify-btn:hover {
+            background-color: #85413b;
+        }
+
+        #result {
+            background-color: #e2ded9;
+            color: #161616;
+            border: 1px solid #B8B8A7;
+            border-radius: 5px;
+            padding: 18px;
+            margin-top: 25px;
+            text-align: center;
+            line-height: 1.7;
+        }
+
+        .letter-heading {
+            color: #6b2f2c;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .letter-seal {
+            color: #6b2f2c;
+            font-size: 24px;
+            margin-top: 10px;
+        }
+
+        .footer {
+            color: #ede9e6;
+            text-align: center;
+            font-size: 12px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 22px;
+            }
+        }
+        /* NAVIGATION BAR BTW */
+.navbar-custom {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 25px 0 30px;
+}
+
+.navbar-custom a {
+    text-decoration: none;
+    color: #ede9e6;
+    background-color: #6b2f2c;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar-custom a:hover {
+    background-color: #4d211f;
+    color: white;
+    transform: translateY(-2px);
+}
+    </style>
+</head>
+
+<body>
+
+    <div>
+        <div class="container">
+
+            <h1>Hogwarts Enrollment Registry ✦</h1>
+
+            <p class="subtitle">
+                Where every name has a story.
+            </p>
+
+            <hr class="divider">
+
+            <p class="section-title">
+                THE OFFICIAL ADMISSIONS RECORD
+            </p>
+
+            <h2>Student Information</h2>
+
+            <label for="first_name">First Name:</label>
+            <input type="text"
+                   id="first_name"
+                   placeholder="Enter your first name">
+
+            <br><br>
+
+            <label for="last_name">Last Name:</label>
+            <input type="text"
+                   id="last_name"
+                   placeholder="Enter your last name">
+
+            <button class="verify-btn"
+                    type="button"
+                    py-click="verify_candidate">
+                ✦ VERIFY ENROLLMENT ✦
+            </button>
+
+            <div id="result" aria-live="polite">
+                <div class="letter-heading">
+                    A LETTER FROM THE ADMISSIONS OFFICE
+                </div>
+
+                Your enrollment result will appear here.
+
+                <div class="letter-seal">✦</div>
+            </div>
+            
+            <nav class="navbar-custom">
+    <a href="index.html">Home</a>
+    <a href="element_checker.html">Element Checker</a>
+    <a href="club_members.html">Club Members</a>
+    <a href="creator.html">Meet the Creator</a>
+</nav>
+
+        </div>
+
+        <p class="footer">
+            ICT 10 • Hogwarts Enrollment Registry
+        </p>
+    </div>
+
+    <!-- Connect Python file -->
+    <script type="py" src="./main.py"></script>
+
+</body>
+</html>
